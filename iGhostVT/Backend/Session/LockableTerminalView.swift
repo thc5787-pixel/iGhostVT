@@ -114,7 +114,7 @@
 
             // MARK: - Accessory bar arrow hold-to-repeat
 
-            private static let accessoryArrowRepeatActionID = UIAction.Identifier("ighostvt.accessory.arrowRepeat")
+            private static let accessoryArrowRepeatActionID = UIAction.Identifier("\(AppEdition.actionPrefix).accessory.arrowRepeat")
             /// The library names each bar button by its item's `title` as its accessibility label.
             private static let accessoryArrowKeys: [String: TerminalKey] = Dictionary(
                 uniqueKeysWithValues: [
